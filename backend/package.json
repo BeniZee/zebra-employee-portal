@@ -1,0 +1,1 @@
+{"name":"zebra-employee-services","version":"1.0.0","private":true,"scripts":{"start":"node server.js"},"dependencies":{"express":"^5.1.0","pg":"^8.16.0","nodemailer":"^7.0.0","dotenv":"^16.5.0","express-rate-limit":"^7.5.0"}}
