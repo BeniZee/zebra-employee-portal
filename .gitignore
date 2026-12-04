@@ -1,5 +1,10 @@
+# private data — never commit
 .env
-backend/.env
-node_modules/
-backup-*/
+.secret_key
+zebra.db
+zebra.db-*
+users.json
+backups/
+__pycache__/
+*.pyc
 .DS_Store
